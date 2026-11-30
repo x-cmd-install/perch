@@ -48,12 +48,12 @@ Total: **13,023** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 19 | 1 | 0 | 0 | 27 |
-| last60d | 2026-09-30 | 1 | 25 | 1 | 4 | 0 | 34 |
-| 90d | 2026-08-31 | 1 | 26 | 1 | 4 | 0 | 35 |
-| last180d | 2026-06-02 | 2 | 27 | 1 | 6 | 0 | 36 |
-| 360d | 2025-12-04 | 13 | 28 | 1 | 8 | 0 | 141 |
-| last720d | 2024-12-09 | 13 | 28 | 1 | 8 | 0 | 178 |
+| 30d | 2026-10-31 | 1 | 19 | 1 | 0 | 0 | 27 |
+| last60d | 2026-10-01 | 1 | 25 | 1 | 4 | 0 | 34 |
+| 90d | 2026-09-01 | 1 | 26 | 1 | 4 | 0 | 35 |
+| last180d | 2026-06-03 | 2 | 27 | 1 | 6 | 0 | 36 |
+| 360d | 2025-12-05 | 13 | 28 | 1 | 8 | 0 | 141 |
+| last720d | 2024-12-10 | 13 | 28 | 1 | 8 | 0 | 178 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for perch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:32:39Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:20:57Z._
