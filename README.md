@@ -38,7 +38,7 @@ Total: **13,023** lines of code across **35** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 107 · **Forks**: 2 · **Open issues**: 8 · **Contributors**: 5
+- **Stars**: 108 · **Forks**: 2 · **Open issues**: 8 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **13,023** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 18 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 1 | 22 | 1 | 4 | 0 | 31 |
-| 90d | 2026-09-09 | 1 | 26 | 1 | 4 | 0 | 34 |
-| last180d | 2026-06-11 | 2 | 26 | 1 | 6 | 0 | 36 |
-| 360d | 2025-12-13 | 13 | 28 | 1 | 8 | 0 | 141 |
-| last720d | 2024-12-18 | 13 | 28 | 1 | 8 | 0 | 178 |
+| 30d | 2026-11-09 | 1 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 1 | 22 | 1 | 3 | 0 | 31 |
+| 90d | 2026-09-10 | 1 | 26 | 1 | 4 | 0 | 34 |
+| last180d | 2026-06-12 | 2 | 26 | 1 | 6 | 0 | 36 |
+| 360d | 2025-12-14 | 13 | 28 | 1 | 8 | 0 | 141 |
+| last720d | 2024-12-19 | 13 | 28 | 1 | 8 | 0 | 178 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for perch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:46:21Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:53:00Z._
