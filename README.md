@@ -48,12 +48,12 @@ Total: **13,023** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 1 | 19 | 2 | 0 | 0 | 27 |
-| 90d | 2026-10-01 | 1 | 25 | 2 | 4 | 0 | 34 |
-| last180d | 2026-07-03 | 2 | 26 | 2 | 6 | 0 | 36 |
-| 360d | 2026-01-04 | 13 | 28 | 2 | 8 | 0 | 141 |
-| last720d | 2025-01-09 | 13 | 28 | 2 | 8 | 0 | 178 |
+| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 1 | 18 | 2 | 0 | 0 | 27 |
+| 90d | 2026-10-02 | 1 | 25 | 2 | 4 | 0 | 34 |
+| last180d | 2026-07-04 | 2 | 26 | 2 | 6 | 0 | 36 |
+| 360d | 2026-01-05 | 13 | 28 | 2 | 8 | 0 | 141 |
+| last720d | 2025-01-10 | 13 | 28 | 2 | 8 | 0 | 178 |
 
 ## Release assets
 
@@ -67,10 +67,6 @@ Total: **13,023** lines of code across **35** files in the top 5 languages.
 | [perch-0.4.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/ricardodantas/perch/releases/download/v0.4.0/perch-0.4.0-x86_64-unknown-linux-musl.tar.gz) | 5.4 MiB | `native/linux/x64/musl` |
 | [SHA256SUMS.txt](https://github.com/ricardodantas/perch/releases/download/v0.4.0/SHA256SUMS.txt) | 648 B | `other` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/perch). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for perch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `perch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +76,4 @@ Install metadata for perch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:02:42Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:06:10Z._
